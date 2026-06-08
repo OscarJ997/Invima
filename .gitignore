@@ -21,7 +21,8 @@ build/
 .env
 .env.*
 
-# IDE
+# IDE / OS
 .idea/
 .vscode/
 *.swp
+.DS_Store

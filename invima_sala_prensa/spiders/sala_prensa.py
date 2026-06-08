@@ -1,4 +1,4 @@
-"""Spider para blogs de Sala de Prensa (Odoo) del INVIMA; solo abril y mayo de 2026."""
+"""Spider para blogs de Sala de Prensa (Odoo) del INVIMA; del 12 de marzo de 2026 hasta hoy."""
 
 from __future__ import annotations
 
@@ -11,8 +11,8 @@ import scrapy
 from invima_sala_prensa.items import NoticiaItem
 from invima_sala_prensa.pharma_filters import es_relevante_farmaceutica
 
-FECHA_DESDE = date(2026, 4, 1)
-FECHA_HASTA = date(2026, 5, 31)
+FECHA_DESDE = date(2026, 5, 15)
+FECHA_HASTA = date(2026, 5, 28)
 BASE_URL = "https://www.invima.gov.co"
 
 
